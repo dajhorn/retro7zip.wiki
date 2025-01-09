@@ -1,0 +1,1 @@
+Welcome to the retro7zip wiki!
