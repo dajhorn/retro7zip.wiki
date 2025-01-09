@@ -7,6 +7,7 @@
 <tr><td><mark>1 GiB</mark></mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td><td>FreeDOS 1.4</td><td>None</td></tr>
 <tr><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td><td>FreeDOS 1.4</td><td>HimemX 3.38</td></tr>
 <tr><td>128 MiB</td><td>256 MiB (!)</td><td>8 MiB</td><td>8 MiB</td><td>FreeDOS 1.4</td><td>Jemm 5.84 with defaults</td></tr>
+<tr><td><mark>2 GiB</mark></td><td>3 MiB (!)</td><td>12 MiB</td><td>12 MiB</td><td>FreeDOS 1.4</td><td>Jemm 5.84 with MAX=0</td></tr>
 <tr><td><mark>4 GiB</mark></td><td>3 MiB (!)</td><td>8 MiB</td><td>8 MiB</td><td>FreeDOS 1.4</td><td>Jemm 5.84 with MAX=4194304</td></tr>
 
 <tr><td>64 MiB</td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td><td>MS-DOS 6.22</td><td>None</td></tr>
