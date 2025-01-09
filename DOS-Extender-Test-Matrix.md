@@ -12,7 +12,7 @@
 
 <tr><td>MS-DOS 6.22</td><td>None</td><td>64 MiB</td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 <tr><td>MS-DOS 6.22</td><td>HIMEM.SYS 3.10</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td></tr>
-<tr><td>MS-DOS 6.22</td><td>HIMEM.SYS 3.10 + EMM386.EXE 4.49</td><td><mark>1 GiB</mark></td><td>64 MiB</td><td>32 MiB</td><td>32 MiB</td></tr>
+<tr><td>MS-DOS 6.22</td><td>HIMEM.SYS 3.10 + EMM386.EXE 4.49</td><td>32 MiB</td><td>64 MiB</td><td>32 MiB</td><td>32 MiB</td></tr>
 
 <tr><td>PC-DOS 7.0 </td><td>None</td><td>64 MiB</td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 <tr><td>PC-DOS 7.0</td><td>HIMEM.SYS 3.15</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td></tr>
