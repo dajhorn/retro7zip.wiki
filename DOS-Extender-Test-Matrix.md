@@ -25,6 +25,7 @@
 <tr><td>SvarDOS 2024-09-15</td><td>None</td><td><mark>1 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 <tr><td>SvarDOS 2024-09-15</td><td>HimemX 3.34</td><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 
+<tr><td>Windows 3.11</td><td>DPMI 0.9</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td></tr>
 <tr><td>Windows 95 (4.00.950A)</td><td>DPMI 0.9</td><td>actual</td><td>actual</td><td>actual</td><td>actual</td></tr>
 <tr><td>Windows 98 SE (4.10.2222A)</td><td>DPMI 0.9</td><td>actual</td><td>actual</td><td>actual</td><td>actual</td></tr>
 <tr><td>Windows Me (4.90.3000A)</td><td>DPMI 0.9</td><td>actual</td><td>actual</td><td>actual</td><td>actual</td></tr>
