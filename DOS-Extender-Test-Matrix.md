@@ -1,4 +1,4 @@
-### Maximum Free Memory Reported by Interrupt 31h Function 05h
+### Maximum Free Memory Reported by Interrupt 31h Function 05h on Large Memory Machines
 
 <table>
 <tr><td align="center" colspan="2">DOS Host<td align="center" colspan="4">DOS Extender</td></td></tr>
