@@ -26,13 +26,18 @@
 <tr><td>SvarDOS 2024-09-15</td><td>HimemX 3.34</td><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 
 <tr><td>Windows 3.11</td><td>DPMI 0.9</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td></tr>
-<tr><td>Windows 95 (4.00.950A)</td><td>DPMI 0.9</td><td>actual</td><td>actual</td><td>actual</td><td>actual</td></tr>
-<tr><td>Windows 98 SE (4.10.2222A)</td><td>DPMI 0.9</td><td>actual</td><td>actual</td><td>actual</td><td>actual</td></tr>
-<tr><td>Windows Me (4.90.3000A)</td><td>DPMI 0.9</td><td>actual</td><td>actual</td><td>actual</td><td>actual</td></tr>
+<tr><td>Windows 95 (4.00.950A)</td><td>DPMI 0.9</td><td>512 MiB (§)</td><td>512 MiB (§)</td><td>512 MiB (§)</td><td>512 MiB (§)</td></tr>
+<tr><td>Windows 95 (4.00.950A)</td><td>DPMI 0.9 + rloew patchmem 7.2</td><td>3 GiB</td><td>3 GiB</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td></tr>
+<tr><td>Windows 98 (4.10.2222A)</td><td>DPMI 0.9</td><td>1 GiB (§)</td><td>1 GiB(§)</td><td>1 GiB (§)</td><td>1 GiB (§)</td></tr>
+<tr><td>Windows 98 (4.10.2222A)</td><td>DPMI 0.9 + rloew patchmem 7.2 </td><td>3 GiB (§)</td><td>3 GiB</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td></tr>
+<tr><td>Windows Me (4.90.3000A)</td><td>DPMI 0.9</td><td>1.9 GiB (§)</td><td>1.9 GiB (§)</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td></tr>
+<tr><td>Windows Me (4.90.3000A)</td><td>DPMI 0.9 + rloew patchmem 7.2</td><td>4 GiB</td><td>4 GiB</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td></tr>
 
 </table>
 
-(!) Indicates likely bugs.
+<p>(!) Indicates likely bugs.
+<br>(§) The vanilla Win9X kernel is unstable or unbootable with more physical memory.
+<br>(☼) The DOS/4G family of extenders fail outright when the DPMI host exposes more than 2 GiB of physical memory.
 
 <ins>Notes</ins>
 * All values are rounded up to the nearest MiB.
