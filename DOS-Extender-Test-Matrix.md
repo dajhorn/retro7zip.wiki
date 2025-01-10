@@ -40,7 +40,7 @@
 <br>(☼) The DOS/4G family of extenders fail outright when the DPMI host exposes more than 2 GiB of physical memory.
 
 <ins>Notes</ins>
-* All values are rounded up to the nearest MiB.
+* All values are rounded to the nearest binary unit.
 * Jemm artificially restricts VCPI clients to 128 MiB by default.
 * DOG/4G Professional 2.01a is the final upstream release by Tenberry.
 * Open Watcom v2 bundles Causeway 4.05, DOS/32A 9.2.1, and DOS/4GW 1.97
