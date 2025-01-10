@@ -22,8 +22,8 @@
 <tr><td>PC-DOS 7.1</td><td>HIMEM.SYS 3.15</td><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 <tr><td>PC-DOS 7.1</td><td>HIMEM.SYS 3.15 + EMM386.EXE</td><td>440 KiB (!)</td><td>180 KiB (!)</td><td>Error 1010 (!)</td><td>Error 1307 (!)</td></tr>
 
-<tr><td>SvarDOS 2024-09-15</td><td>None</td><td><mark>1 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
-<tr><td>SvarDOS 2024-09-15</td><td>HimemX 3.34</td><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
+<tr><td>SvarDOS 2024‑09‑15</td><td>None</td><td><mark>1 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
+<tr><td>SvarDOS 2024‑09‑15</td><td>HimemX 3.34</td><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td></tr>
 
 <tr><td>Windows 3.11</td><td>DPMI 0.9</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td><td>64 MiB</td></tr>
 <tr><td>Windows 95 (4.00.950A)</td><td>DPMI 0.9</td><td>512 MiB (§)</td><td>512 MiB (§)</td><td>512 MiB (§)</td><td>512 MiB (§)</td></tr>
