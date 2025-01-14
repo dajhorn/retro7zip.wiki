@@ -48,4 +48,8 @@
 * All values are rounded to the nearest binary unit.
 * Jemm artificially restricts VCPI clients to 128 MiB by default.
 * DOG/4G Professional 2.01a is the final upstream release by Tenberry.
-* Open Watcom v2 bundles Causeway 4.05, DOS/32A 9.2.1, and DOS/4GW 1.97
+* Open Watcom v2 bundles and has project templates for:
+  - [Causeway](https://github.com/open-watcom/open-watcom-v2/tree/master/contrib/extender/causeway)
+  - [DOS/32A](https://github.com/open-watcom/open-watcom-v2/tree/master/contrib/extender/dos32a)
+  - [DOS/4GW](https://github.com/open-watcom/open-watcom-v2/tree/master/bld/redist/dos4gw)
+  - [PMODE/W](https://github.com/open-watcom/open-watcom-v2/tree/master/bld/redist/pmodew)
