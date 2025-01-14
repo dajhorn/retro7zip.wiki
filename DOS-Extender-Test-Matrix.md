@@ -4,6 +4,8 @@
 <tr><td align="center" colspan="2">DOS Host<td align="center" colspan="5">DOS Extender</td></td></tr>
 <tr><td>Distribution</td><td>Memory Manager</td><td><b>Causeway 4.05</a></td><td><b>DOS/32A 9.2.1</b></td><td><b>DOS/4GP 2.01a</b></td><td><b>DOS/4GW 1.97</b></td><td><b>PMODE/W 1.33</b></td></tr>
 
+<tr><td>DOSBox-X</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+
 <tr><td>FreeDOS 1.4</td><td>None</td><td><mark>1 GiB</mark></mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td><td></td></tr>
 <tr><td>FreeDOS 1.4</td><td>HimemX 3.38</td><td><mark>2 GiB</mark></td><td><mark>2 GiB</mark></td><td>64 MiB</td><td>64 MiB</td><td></td></tr>
 <tr><td>FreeDOS 1.4</td><td>Jemm 5.84 with defaults</td><td>128 MiB</td><td>256 MiB (!)</td><td>8 MiB</td><td>8 MiB</td><td></td></tr>
@@ -32,6 +34,9 @@
 <tr><td>Windows 98 (4.10.2222A)</td><td>DPMI 0.9 + rloew patchmem 7.2 </td><td>3 GiB</td><td>3 GiB</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td><td></td></tr>
 <tr><td>Windows Me (4.90.3000A)</td><td>DPMI 0.9</td><td>1.9 GiB (§)</td><td>1.9 GiB (§)</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td><td></td></tr>
 <tr><td>Windows Me (4.90.3000A)</td><td>DPMI 0.9 + rloew patchmem 7.2</td><td>4 GiB</td><td>4 GiB</td><td>DOS/16M Error 6 (☼)</td><td>DOS/16M Error 6 (☼)</td><td></td></tr>
+
+<tr><td>Windows NT 3.51 SP5</td><td>DPMI 0.9</td><td></td><td></td><td>64 MiB</td><td></td><td></td></tr>
+<tr><td>Windows NT 4.0 SP6</td><td>DPMI 0.9</td><td></td><td></td><td></td><td></td><td></td></tr>
 
 </table>
 
