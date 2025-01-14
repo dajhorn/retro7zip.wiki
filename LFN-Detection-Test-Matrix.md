@@ -11,6 +11,7 @@
 <tr> <td>FreeDOS 1.4</td>              <td>DOSLFN 0.41f</td>  <td align="center">✅</td> <td align="center">✅</td> <td align="center">✅</td> </tr>
 
 <tr> <td>MS-DOS 6.22</td>              <td>None</td>          <td align="center">✅</td> <td align="center">✅</td> <td align="center">✅</td> </tr>
+<tr> <td>MS-DOS 6.22</td>              <td>DOSLFN 0.41f</td>  <td align="center">✅</td> <td align="center">✅</td> <td align="center">✅</td> </tr>
 
 <tr> <td>PC-DOS 7.0 </td>              <td>None</td>          <td align="center">✅</td> <td align="center"></td>    <td align="center"></td>   </tr>
 <tr> <td>PC-DOS 7.1 </td>              <td>None</td>          <td align="center">✅</td> <td align="center"></td>    <td align="center"></td>   </tr>
