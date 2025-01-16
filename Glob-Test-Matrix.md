@@ -1,11 +1,13 @@
 ## _dos_findfirst globbing behavior
 
-| Host                 | \\?      | \\??     | ?       | ??      | ?.       | .?       | \*       | \*.\*    | \*.\*.\*     | ?{16}   |
-| :---                 | ---      | ---      | ---     | ---     | ---      | ---      | ---      | ---      | ---          | ---     |
-| FreeDOS 1.4          | errno=18 | errno=18 | •       | •<br>•• | •        | errno=2  | 8+0      | 8+3      | errno=2      | 8+0     |
-| FreeDOS 1.4 + DOSLFN | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2 |
-| MS-DOS 7.0           | errno=18 | errno=18 | •       | •<br>•• | •        | errno=3  | 8+0      | global   | errno=3      | 8+0     |
-| Windows 95 OSR1      | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2 |
-| MS-DOS 7.1           | errno=18 | errno=18 | •       | •<br>•• | •        | errno=3  | 8+0      | 8+3      | errno=3      | 8+0     |
-| Windows 98 SE        | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2 |
-| Windows NT 3.51 SP5  | errno=18 | errno=18 | •<br>•• | •<br>•• | •<br>••  | errno=3  | 8+0      | 8+3      | errno=3      | 8+0     |
+| Host                 | \\?      | \\??     | ?       | ??      | ?.       | .?       | \*       | \*.\*    | \*.\*.\*     | ?{16}    |
+| :---                 | ---      | ---      | ---     | ---     | ---      | ---      | ---      | ---      | ---          | ---      |
+| DOSBox-X LFN=OFF     | •<br>••  | •<br>••  | •<br>•• | •<br>•• | •<br>••  | •        | 8+0      | 8+3      | errno=2      | 8+0      |
+| DOSBox-X LFN=ON      | •<br>••  | •<br>••  | •<br>•• | •<br>•• | •<br>••  | •<br>••  | global   | global   | exact<br>••  | errno=18 |
+| FreeDOS 1.4          | errno=18 | errno=18 | •       | •<br>•• | •        | errno=2  | 8+0      | 8+3      | errno=2      | 8+0      |
+| FreeDOS 1.4 + DOSLFN | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2  |
+| MS-DOS 7.0           | errno=18 | errno=18 | •       | •<br>•• | •        | errno=3  | 8+0      | global   | errno=3      | 8+0      |
+| Windows 95 OSR1      | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2  |
+| MS-DOS 7.1           | errno=18 | errno=18 | •       | •<br>•• | •        | errno=3  | 8+0      | 8+3      | errno=3      | 8+0      |
+| Windows 98 SE        | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2  |
+| Windows NT 3.51 SP5  | errno=18 | errno=18 | •<br>•• | •<br>•• | •<br>••  | errno=3  | 8+0      | 8+3      | errno=3      | 8+0      |
