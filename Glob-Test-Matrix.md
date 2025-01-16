@@ -11,3 +11,4 @@
 | MS-DOS 7.1           | errno=18 | errno=18 | •       | •<br>•• | •        | errno=3  | 8+0      | 8+3      | errno=3      | 8+0      |
 | Windows 98 SE        | errno=2  | errno=2  | •       | ••      | •        | ••       | global   | global   | exact<br>••  | errno=2  |
 | Windows NT 3.51 SP5  | errno=18 | errno=18 | •<br>•• | •<br>•• | •<br>••  | errno=3  | 8+0      | 8+3      | errno=3      | 8+0      |
+| Windows NT 4.0 SP6   | errno=18 | errno=19 | •<br>•• | •<br>•• | •<br>••  | errno=3  | 8+0      | 8+3      | errno=3      | 8+0      |
