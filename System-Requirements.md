@@ -9,6 +9,13 @@
 | `7zdec_dos`  Minimalistic | DOS 3.3 or Windows 95         | 386  |  2MB  |    45 KB | 386 Size
 
 
+## ![386 Enhanced Icon](https://github.com/user-attachments/assets/b9eae506-df28-4a8c-9362-26b4cbd5b473) System Sizing
+
+* 7zr.exe is the best choice.
+* Use 7zdec.exe in boot media and embedded solutions.
+* Use 7zm.exe on computers that have an actual 80386 processor made in the 1980s, or in places where 300 KB of payload space matter.
+
+
 ## ![Texas Icon 36x24](https://github.com/user-attachments/assets/84d7b8af-5054-4fb0-889e-24634d58650c) Texan Mode
 All wcc386 compiler optimizations are enabled in Texan mode.
 
