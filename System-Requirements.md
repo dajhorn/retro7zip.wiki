@@ -1,12 +1,12 @@
 ## ![Retro7zip Icon 36x24](https://github.com/user-attachments/assets/e3474408-c4e2-41ea-bb8c-5d2d609124fe) Retro7zip System Requirements
 
-| Variant                       | Operating System                 | CPU  | RAM   | HDD      | Optimizations
-| :---                          | :---                             | ---: | ---:  | ---:     |  :---    
+| Variant                   | Oldest Operating System       | CPU  | RAM   | HDD      | Optimizations
+| :---                      | :---                          | ---: | ---:  | ---:     |  :---    
 | `7za_win32c` Aggregated   | Windows 95 or Windows NT 3.51 | 386  | 12MB  | 1,400 KB | 686 Texan
-| `7za_dos`    Aggregated   | DOS 3.3 or Windows 95         | 386  | 12MB  | 1,300 KB | 686 Texan
-| `7zr_dos`    Reduced      | DOS 3.3 or Windows 95         | 386  |  8MB  |   650 KB | 686 Texan
-| `7zm_dos`    Miniature    | DOS 3.3 or Windows 95         | 386  |  4MB  |   325 KB | 386 Size
-| `7zdec_dos`  Minimalistic | DOS 3.3 or Windows 95         | 386  |  2MB  |    80 KB | 386 Size
+| `7za_dos`    Aggregated   | DOS 3.3 or Windows 95         | 386  | 12MB  | 1,260 KB | 686 Texan
+| `7zr_dos`    Reduced      | DOS 3.3 or Windows 95         | 386  |  8MB  |   642 KB | 686 Texan
+| `7zm_dos`    Miniature    | DOS 3.3 or Windows 95         | 386  |  4MB  |   317 KB | 386 Size
+| `7zdec_dos`  Minimalistic | DOS 3.3 or Windows 95         | 386  |  2MB  |    45 KB | 386 Size
 
 
 ## ![Texas Icon 36x24](https://github.com/user-attachments/assets/84d7b8af-5054-4fb0-889e-24634d58650c) Texan Mode
