@@ -1,17 +1,19 @@
-## ![Retro7zip Icon 36x24](https://github.com/user-attachments/assets/e3474408-c4e2-41ea-bb8c-5d2d609124fe) Retro7zip System Requirements
+# ![Retro7zip Icon 36x24](https://github.com/user-attachments/assets/e3474408-c4e2-41ea-bb8c-5d2d609124fe) Retro7zip
 
-| Variant                   | Oldest Operating System       | CPU  | RAM   | HDD      | Optimizations
-| :---                      | :---                          | ---: | ---:  | ---:     |  :---    
-| `7za_win32c` Aggregated   | Windows 95 or Windows NT 3.51 | 386  | 12MB  | 1,400 KB | 686 Texan
-| `7za_dos`    Aggregated   | DOS 3.3 or Windows 95         | 386  | 12MB  | 1,260 KB | 686 Texan
-| `7zr_dos`    Reduced      | DOS 3.3 or Windows 95         | 386  |  8MB  |   642 KB | 686 Texan
-| `7zm_dos`    Miniature    | DOS 3.3 or Windows 95         | 386  |  4MB  |   317 KB | 386 Size
-| `7zdec_dos`  Minimalistic | DOS 3.3 or Windows 95         | 386  |  2MB  |    45 KB | 386 Size
+## System Requirements
+
+| Variant                | Features  | Oldest DOS  | Oldest Windows                    | CPU  | RAM   | HDD      | Optimizations
+| :---                   | :---      | :---        | :---                              | ---: | ---:  | ---:     |  ---:    
+| `7za.exe`   for Win32c | All       |             | Windows 95 or<br>Windows NT 3.51 | 386  | 12MB  | 1,400 KB | 686 Texan
+| `7za.exe`   for DOS    | All       | DOS 3.3     | Windows 95                        | 386  | 12MB  | 1,260 KB | 686 Texan
+| `7zr.exe`   for DOS    | Most      | DOS 3.3     | Windows 95                        | 386  |  8MB  |   642 KB | 686 Texan
+| `7zm.exe`   for DOS    | Some      | DOS 3.3     | Windows 95                        | 386  |  4MB  |   317 KB | 386 Size
+| `7zdec.exe` for DOS    | None      | DOS 3.3     | Windows 95                        | 386  |  2MB  |    45 KB | 386 Size
 
 
 ## ![386 Enhanced Icon](https://github.com/user-attachments/assets/b9eae506-df28-4a8c-9362-26b4cbd5b473) System Sizing
 
-* 7zr.exe is the best choice.
+* 7zr.exe is the best choice for distribution.
 * Use 7zdec.exe in boot media and embedded solutions.
 * Use 7zm.exe on computers that have an actual 80386 processor made in the 1980s, or in places where 300 KB of payload space matter.
 
