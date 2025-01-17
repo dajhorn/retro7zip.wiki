@@ -35,3 +35,27 @@
 <p><tt>❌(!)</tt> Errors.
 <p><tt>❌(+)</tt> False positives.
 <p><tt>❌(-)</tt> False negatives.
+
+
+## Interrupt 21h, Function 71h, Subfunction 47h
+[RBIL - Windows95 - LONG FILENAME - GET CURRENT DIRECTORY](https://fd.lod.bz/rbil/interrup/dos_kernel/217147.html)
+
+| LFN Host         | LFN Provider  | cflag  | ah      | al      | esi
+| :---             | :---          | :---   | :---    | :---    | :---
+| Windows NT 3.1   |               | hang   | hang    | hang    |
+| MS-DOS 6.22      |               | 0      | 0x0071  | 0x0000  |
+| PC-DOS 7.0       |               | 0      | 0x0071  | 0x0000  |
+| Windows NT 3.51  |               | 0      | 0x0071  | 0x0000  |
+| Windows NT 4.0   |               | 0      | 0x0071  | 0x0000  |
+| DOSBox-X         | Off           | 1      | 0x0071  | 0x0000  |
+| FreeDOS 1.4      |               | 1      | 0x0071  | 0x0000  |
+| MS-DOS 7.0       |               | 1      | 0x0071  | 0x0000  |
+| MS-DOS 7.1       |               | 1      | 0x0071  | 0x0000  |
+| FreeDOS 1.4      | DOSLFN 0.41f  | 0      | 0x0071  | 0x0047  | 0
+| MS-DOS  6.22     | DOSLFN 0.41f  | 0      | 0x0071  | 0x0047  | 0
+| MS-DOS  7.0      | DOSLFN 0.41f  | 0      | 0x0071  | 0x0047  | 0
+| MS-DOS  7.1      | DOSLFN 0.41f  | 0      | 0x0071  | 0x0047  | 0
+| PC-DOS  7.0      | DOSLFN 0.41f  | 0      | 0x0071  | 0x0047  | 0
+| DOSBox-X         | On            | 0      | 0x0000  | 0x0000  | 0
+| Windows 95 OSR1  |               | 0      | 0x0000  | 0x0000  | !0
+| Windows 98 SE    |               | 0      | 0x0000  | 0x0000  | !0
