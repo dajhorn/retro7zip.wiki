@@ -4,7 +4,7 @@
 
 | Variant                | Features  | Oldest DOS  | Oldest Windows                    | CPU  | RAM   | HDD      | Optimizations
 | :---                   | :---      | :---        | :---                              | ---: | ---:  | ---:     |  ---:    
-| `7za.exe`   for Win32c | All       |             | Windows 95 or<br>Windows NT 3.51 | 386  | 12MB  | 1,400 KB | 686 Texan
+| `7za.exe`   for Win32c | All       |             | Windows 95 or<br>Windows NT 3.50  | 386  | 12MB  | 1,203 KB | 686 Texan
 | `7za.exe`   for DOS    | All       | DOS 3.3     | Windows 95                        | 386  | 12MB  | 1,260 KB | 686 Texan
 | `7zr.exe`   for DOS    | Most      | DOS 3.3     | Windows 95                        | 386  |  8MB  |   642 KB | 686 Texan
 | `7zm.exe`   for DOS    | Some      | DOS 3.3     | Windows 95                        | 386  |  4MB  |   317 KB | 386 Size
