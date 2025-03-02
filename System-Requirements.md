@@ -1,6 +1,29 @@
-# ![Retro7zip Icon 36x24](https://github.com/user-attachments/assets/e3474408-c4e2-41ea-bb8c-5d2d609124fe) Retro7zip
+# ![Retro7zip Icon 36x24](https://github.com/user-attachments/assets/e3474408-c4e2-41ea-bb8c-5d2d609124fe) Retro7zip System Requirements
 
-## System Requirements
+
+## DOS System Requirements
+
+* 386 CPU
+* 4 MB RAM
+* DOS 3.3 Compatibility
+
+FreeDOS, MS-DOS, PC-DOC, SvarDOS, IBM OS/2 and others are compatible.
+
+Long File Names are supported through the DOSLFN TSR on plain DOS,
+or natively on Windows 95, Windows 98, and Windows Me.
+
+
+## Windows System Requirements
+
+* 386 CPU
+* 12 MB RAM
+* Win32c Compatibility
+
+Windows 9x, Windows NT 3.50, Windows NT 3.51, and Windows NT 4.0 are
+compatible.
+
+
+## Program Variants
 
 | Variant                | Features  | Oldest DOS  | Oldest Windows                    | CPU  | RAM   | HDD      | Optimizations
 | :---                   | :---      | :---        | :---                              | ---: | ---:  | ---:     |  ---:    
