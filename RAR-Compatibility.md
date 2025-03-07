@@ -14,7 +14,9 @@ The `7za.exe` program variant includes the [UnRAR](https://www.rarlab.com/rar_ad
 
 - RAR 2.90 should be used to create archives for 16-bit DOS machines.
 - RAR 3.93 should be used to create archives for 32-bit DOS machines.
-- Versions after 3.93 create DOS-compatible archives with insignificantly better efficiency, and occasionally introduce compatibility quirks for DOS machines.
+- WinRAR 2.90 provides the smallest SFX module for 16-bit DOS machines.
+
+Versions after 3.93 create DOS-compatible archives with insignificantly better efficiency, and occasionally introduce compatibility quirks for DOS machines.
 
 
 ## RAR 2.50
@@ -52,6 +54,18 @@ https://www.rarlab.com/rar/rarx393.exe
 - Has the recovery record feature and the recovery volume feature.
 
 
+## WinRAR 2.90
+
+https://www.rarlab.com/rar/wrar290.exe
+
+- Runs on Windows 11.
+- Bundles the smallest SFX module for 16-bit DOS.
+- The `DOS.SFX` file from WinRAR 2.90 is 9,493 bytes and has a 64 KiB dictionary limit.
+- Copy `DOS.SFX` to a RAR 2.90 installation path and rename it `DEFAULT.SFX`.
+
+For comparison, the redistributable `PK250DOS.EXE` bundles a `PKUNZJR.COM` utility that is 2,916 bytes and can be used as an SFX module for ZIP archives.
+
+
 ## WinRAR 6.24
 
 https://www.rarlab.com/rar/winrar-x32-624.exe
@@ -63,11 +77,11 @@ https://www.rarlab.com/rar/winrar-x64-624.exe
 - Last version with a 32-bit build.
 - Last version that can create archives at the “RAR4” level.
 - RAR 3.93 reads "RAR4" archives created by this version.
-- RAR 3.93 is only slightly less efficient than this version.
+- RAR 3.93 is only slightly less efficient than this version at the "RAR4" level.
 
 
 ## Efficiency Comparisons
 
-- RAR 6.24 is typically less than 5% more efficient than RAR 2.50 with a 64KB dictionary.
-- RAR 6.24 is typically less than 2% more efficient than RAR 3.93 with a 64KB dictionary.
-- RAR 6.24 is typically less than 1% more efficient than RAR 3.93 with a 4096KB dictionary.
+- RAR 6.24 is typically less than 5% more efficient than RAR 2.50 with a 64 KiB dictionary.
+- RAR 6.24 is typically less than 2% more efficient than RAR 3.93 with a 64 KiB dictionary.
+- RAR 6.24 is typically less than 1% more efficient than RAR 3.93 with a 4096 KiB dictionary.
