@@ -85,3 +85,136 @@ https://www.rarlab.com/rar/winrar-x64-624.exe
 - RAR 6.24 is typically less than 5% more efficient than RAR 2.50 with a 64 KiB dictionary.
 - RAR 6.24 is typically less than 2% more efficient than RAR 3.93 with a 64 KiB dictionary.
 - RAR 6.24 is typically less than 1% more efficient than RAR 3.93 with a 4096 KiB dictionary.
+
+# Compatibility Tables
+
+## Old "RAR4" Container Family
+
+Compatibility reading RAR archives created by invocations like:
+
+- `rar a -m5 -mdE -mm -s` for old 16-bit RAR releases.
+- `rar a -m5 -mdG -s` for old 32-bit RAR releases.
+- `rar a -m5 -ma4 -mdG -s` for modern WinRAR releases.
+
+<table><tbody>
+  <tr>
+    <td></td>
+    <td>RAR1</td>
+    <td>RAR2</td>
+    <td>RAR3</td>
+    <td>RAR4</td>
+    <td>RAR5</td>
+    <td>RAR6</td>
+  </tr>
+  <tr>
+    <td align="right">7za.exe</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td align="right">RAR 1.55</td>
+    <td>✅</td>
+    <td>❌<sup>1,2</sup></td>
+    <td>❌<sup>1,2</sup></td>
+    <td>❌<sup>1,2</sup></td>
+    <td>❌<sup>1,2</sup></td>
+    <td>❌<sup>1,2</sup></td>
+  </tr>
+  <tr>
+    <td align="right">RAR 2.50</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>❌<sup>1</sup></td>
+    <td>❌<sup>1,2</sup></td>
+    <td>❌<sup>1,2</sup></td>
+    <td>❌<sup>1,2</sup></td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 2.50</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>❌<sup>1</sup>❗</td>
+    <td>❌<sup>1</sup>❗</td>
+    <td>❌<sup>1</sup>❗</td>
+    <td>❌<sup>1</sup>❗</td>
+  </tr>
+  <tr>
+    <td align="right">RAR 2.90</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>❌<sup>2</sup></td>
+    <td>❌<sup>2</sup></td>
+    <td>❌<sup>2</sup></td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 2.90</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>❌<sup>1</sup>❗</td>
+    <td>❌<sup>1</sup>❗</td>
+    <td>❌<sup>1</sup>❗</td>
+  </tr>
+  <tr>
+    <td align="right">RAR 3.93</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 3.93</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 4.20</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 5.91</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 6.24</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td align="right">WinRAR 7.11</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+</tbody></table>
+<br>❌<sup>1</sup> Unrecognized Methods
+<br>❌<sup>2</sup> Unrecognized Headers
+<br>❗ Crashes
