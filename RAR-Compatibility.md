@@ -88,133 +88,149 @@ https://www.rarlab.com/rar/winrar-x64-624.exe
 
 # Compatibility Tables
 
-## Old "RAR4" Container Family
-
-Compatibility reading RAR archives created by invocations like:
-
-- `rar a -m5 -mdE -mm -s` for old 16-bit RAR releases.
-- `rar a -m5 -mdG -s` for old 32-bit RAR releases.
-- `rar a -m5 -ma4 -mdG -s` for modern WinRAR releases.
+## Old RAR4 Container Family
 
 <table><tbody>
   <tr>
+    <td align="right">Readers</td>
+    <td align="center" colspan="6">Writers</td>
+  </tr>
+  <tr>
     <td></td>
-    <td>RAR1</td>
-    <td>RAR2</td>
-    <td>RAR3</td>
-    <td>RAR4</td>
-    <td>RAR5</td>
-    <td>RAR6</td>
+    <td>RAR 1.55</td>
+    <td>RAR 2.90</td>
+    <td>WinRAR 3.90</td>
+    <td>WinRAR 4.20</td>
+    <td>WinRAR 5.91</td>
+    <td>WinRAR 6.24</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center">RAR1</td>
+    <td align="center">RAR2</td>
+    <td align="center" colspan="5">RAR4 Container Family</td>
   </tr>
   <tr>
     <td align="right">7za.exe</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td align="right">RAR 1.55</td>
-    <td>✅</td>
-    <td>❌<sup>1,2</sup></td>
-    <td>❌<sup>1,2</sup></td>
-    <td>❌<sup>1,2</sup></td>
-    <td>❌<sup>1,2</sup></td>
-    <td>❌<sup>1,2</sup></td>
+    <td align="center">✅</td>
+    <td align="center">❌<sup>1,2</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
   </tr>
   <tr>
     <td align="right">RAR 2.50</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>❌<sup>1</sup></td>
-    <td>❌<sup>1,2</sup></td>
-    <td>❌<sup>1,2</sup></td>
-    <td>❌<sup>1,2</sup></td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">❌<sup>1</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
+    <td align="center">❌<sup>1,2</sup></td>
   </tr>
   <tr>
     <td align="right">WinRAR 2.50</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>❌<sup>1</sup>❗</td>
-    <td>❌<sup>1</sup>❗</td>
-    <td>❌<sup>1</sup>❗</td>
-    <td>❌<sup>1</sup>❗</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">❌<sup>1</sup>❗</td>
+    <td align="center">❌<sup>1</sup>❗</td>
+    <td align="center">❌<sup>1</sup>❗</td>
+    <td align="center">❌<sup>1</sup>❗</td>
   </tr>
   <tr>
     <td align="right">RAR 2.90</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>❌<sup>2</sup></td>
-    <td>❌<sup>2</sup></td>
-    <td>❌<sup>2</sup></td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">❌<sup>2</sup></td>
+    <td align="center">❌<sup>2</sup></td>
+    <td align="center">❌<sup>2</sup></td>
   </tr>
   <tr>
     <td align="right">WinRAR 2.90</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>❌<sup>1</sup>❗</td>
-    <td>❌<sup>1</sup>❗</td>
-    <td>❌<sup>1</sup>❗</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">❌<sup>1</sup>❗</td>
+    <td align="center">❌<sup>1</sup>❗</td>
+    <td align="center">❌<sup>1</sup>❗</td>
   </tr>
   <tr>
     <td align="right">RAR 3.93</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td align="right">WinRAR 3.93</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td align="right">WinRAR 4.20</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td align="right">WinRAR 5.91</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td align="right">WinRAR 6.24</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td align="right">WinRAR 7.11</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
-    <td>✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
 </tbody></table>
-<br>❌<sup>1</sup> Unrecognized Methods
-<br>❌<sup>2</sup> Unrecognized Headers
-<br>❗ Crashes
+
+- ❌<sup>1</sup> Unrecognized Methods
+- ❌<sup>2</sup> Unrecognized Headers
+- ❗ Crashes
+
+### Testing Notes
+
+Archives were created with maximal compression and maximum dictionary sizes:
+
+- RAR 1: `rar a -m5 -s`
+- RAR 2:  `rar a -m5 -mdE -mm -s`
+- WinRAR 3 and WinRAR 4:  `rar a -m5 -mdG -s`
+- WinRAR 5 and WinRAR 6:  `rar a -m5 -ma4 -mdG -s`
+- WinRAR 7 cannot create archives in the old RAR4 container format.
+
